@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La fragilità come esperienza urbana | Interviste</title>
+    <link rel="stylesheet" href="./styles.css?v=30" />
+  </head>
+  <body>
+    <header class="inner-header">
+      <nav class="topbar dark-nav">
+        <a class="brand" href="./index.html">
+          <strong>Fragilità urbana</strong>
+          <span>Liceo Pertini di Bolzano</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="site-menu" id="site-menu" aria-hidden="true">
+          <a href="./index.html">Home</a>
+          <a href="./sondaggio.html">Sondaggio</a>
+          <a href="./mappa.html">Mappa</a>
+          <a class="active" href="./interviste.html">Interviste</a>
+          <a href="./contatti.html">Contatti</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <section class="page-heading compact">
+        <p class="eyebrow dark">Interviste</p>
+        <h1>Le testimonianze raccolte.</h1>
+        <p>
+          Le interviste raccolgono racconti, percezioni e riflessioni sulla
+          fragilità nello spazio urbano. Per rispettare la privacy delle persone
+          intervistate, i video non mostrano il volto e vengono presentati senza
+          nomi.
+        </p>
+      </section>
+
+      <section class="video-grid">
+        <article class="video-card">
+          <video controls preload="metadata">
+            <source src="./assets/videos/intervista-01.mp4" type="video/mp4" />
+          </video>
+          <div>
+            <span>Intervista 01</span>
+            <h2>Intervista 01</h2>
+            <button
+              class="button button-dark video-open"
+              type="button"
+              data-video-src="./assets/videos/intervista-01.mp4"
+            >
+              Apri intervista
+            </button>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <video controls preload="metadata">
+            <source src="./assets/videos/intervista-02.mp4" type="video/mp4" />
+          </video>
+          <div>
+            <span>Intervista 02</span>
+            <h2>Intervista 02</h2>
+            <button
+              class="button button-dark video-open"
+              type="button"
+              data-video-src="./assets/videos/intervista-02.mp4"
+            >
+              Apri intervista
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <div class="video-modal" id="video-modal" aria-hidden="true">
+      <button class="video-close" type="button" aria-label="Chiudi video">Chiudi</button>
+      <video id="modal-video" controls></video>
+    </div>
+
+    <footer class="footer">
+      <p>made by mattia micheluzzi ®</p>
+    </footer>
+    <script src="./script.js?v=30"></script>
+  </body>
+</html>

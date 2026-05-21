@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La fragilità come esperienza urbana | Contatti</title>
+    <link rel="stylesheet" href="./styles.css?v=30" />
+  </head>
+  <body>
+    <header class="inner-header">
+      <nav class="topbar dark-nav">
+        <a class="brand" href="./index.html">
+          <strong>Fragilità urbana</strong>
+          <span>Liceo Pertini di Bolzano</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="site-menu" id="site-menu" aria-hidden="true">
+          <a href="./index.html">Home</a>
+          <a href="./sondaggio.html">Sondaggio</a>
+          <a href="./mappa.html">Mappa</a>
+          <a href="./interviste.html">Interviste</a>
+          <a class="active" href="./contatti.html">Contatti</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-content contact-page">
+      <section class="page-heading compact">
+        <p class="eyebrow dark">Contatti</p>
+        <h1>Scrivici per domande sul progetto.</h1>
+      </section>
+
+      <section class="contact-layout">
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="access_key"
+            value="1c8ed4bf-585a-4f1c-b664-cc3eb056b289"
+          />
+          <input type="hidden" name="from_name" value="La fragilità come esperienza urbana" />
+          <input
+            type="hidden"
+            name="subject"
+            value="Messaggio dal sito La fragilità come esperienza urbana"
+          />
+          <input
+            type="hidden"
+            name="destinatario_previsto"
+            value="sophie.barberracorrado@liceopertinibz.it"
+          />
+          <label>
+            Nome
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Messaggio
+            <textarea name="message" rows="7" required></textarea>
+          </label>
+          <button class="button button-dark" type="submit">Invia messaggio</button>
+        </form>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>made by mattia micheluzzi ®</p>
+    </footer>
+    <script src="./script.js?v=30"></script>
+  </body>
+</html>

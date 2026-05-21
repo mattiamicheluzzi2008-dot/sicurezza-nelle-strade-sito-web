@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La fragilità come esperienza urbana | Mappa</title>
+    <link rel="stylesheet" href="./styles.css?v=30" />
+  </head>
+  <body>
+    <header class="inner-header">
+      <nav class="topbar dark-nav">
+        <a class="brand" href="./index.html">
+          <strong>Fragilità urbana</strong>
+          <span>Liceo Pertini di Bolzano</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <div class="site-menu" id="site-menu" aria-hidden="true">
+          <a href="./index.html">Home</a>
+          <a href="./sondaggio.html">Sondaggio</a>
+          <a class="active" href="./mappa.html">Mappa</a>
+          <a href="./interviste.html">Interviste</a>
+          <a href="./contatti.html">Contatti</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <section class="page-heading compact">
+        <p class="eyebrow dark">Mappa di Bolzano</p>
+        <h1>La mappa emotiva della città.</h1>
+        <p>
+          La mappa raccoglie luoghi e vie citati nel sondaggio come spazi che
+          generano senso di esposizione, fragilità o insicurezza. Non è una
+          classifica dei luoghi, ma una rappresentazione emotiva della città.
+        </p>
+      </section>
+
+      <section class="map-shell">
+        <div id="bolzano-map" aria-label="Mappa interattiva di Bolzano"></div>
+        <aside>
+          <h2>Legenda</h2>
+          <p><span class="legend-line"></span>Zone emerse dal sondaggio</p>
+          <p><span class="legend-street"></span>Vie evidenziate</p>
+          <p><span class="legend-dot"></span>Centro di Bolzano</p>
+          <div class="map-tags">
+            <span>Stazione</span>
+            <span>Casanova</span>
+            <span>Via Palermo</span>
+            <span>Piazza Verdi</span>
+            <span>Via Resia</span>
+            <span>Via Milano</span>
+            <span>Viale Trento</span>
+            <span>Firmian</span>
+            <span>Piazza Universita</span>
+            <span>Via Cappuccini</span>
+            <span>Piazza Domenicani</span>
+            <span>Oltrisarco</span>
+            <span>Zona industriale</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>made by mattia micheluzzi ®</p>
+    </footer>
+
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDl5PtoNRkB_2xriFfO2V4d6e4AfwrV9E4&callback=initBolzanoMap"
+      async
+      defer
+    ></script>
+    <script src="./script.js?v=30"></script>
+  </body>
+</html>
